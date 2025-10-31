@@ -1,0 +1,128 @@
+.checkout-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; 
+  align-items: center; 
+  background: linear-gradient(135deg, #f9f9ff, #e3f2fd);
+  font-family: 'Poppins', sans-serif;
+  padding: 40px 20px;
+}
+
+.checkout-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2e7d32;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.checkout-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.1);
+  padding: 40px 50px;
+  max-width: 900px;
+  width: 100%;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.order-summary,
+.address-section {
+  flex: 1;
+  min-width: 320px;
+}
+
+.order-summary h4,
+.address-section h4 {
+  font-size: 1.3rem;
+  color: #1565c0;
+  margin-bottom: 15px;
+}
+
+.checkout-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.checkout-img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.checkout-details h5 {
+  margin: 0;
+  font-size: 1rem;
+  color: #424242;
+}
+
+.checkout-details p {
+  margin: 0;
+  color: #757575;
+}
+
+.total {
+  font-size: 1.2rem;
+  margin-top: 20px;
+  text-align: right;
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.address-input {
+  width: 100%;
+  height: 120px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 1rem;
+  resize: none;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.address-input:focus {
+  border-color: #42a5f5;
+  box-shadow: 0 0 5px rgba(66, 165, 245, 0.4);
+}
+
+.place-order-btn {
+  display: block;
+  width: 100%;
+  background: linear-gradient(90deg, #42a5f5, #2e7d32);
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 0;
+  font-size: 1.1rem;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.place-order-btn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 10px rgba(46, 125, 50, 0.3);
+}
+
+@media (max-width: 768px) {
+  .checkout-content {
+    flex-direction: column;
+    padding: 30px 25px;
+    align-items: stretch;
+  }
+
+  .checkout-title {
+    font-size: 1.7rem;
+  }
+}

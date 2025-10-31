@@ -1,0 +1,14 @@
+.hero-section {
+  background: linear-gradient(135deg, #4a90e2, #50e3c2);
+  color: white;
+}
+
+.btn-hover-zoom:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+.Footer {
+  background-color: white;
+  color: black;
+}
